@@ -21,6 +21,8 @@ laporan yang dikumpulkan ke dosen.
 
 Notebook di repo ini sama dengan yang dikumpulkan, kecuali nama sekolah yang diganti "sekolah mitra penelitian" dan nama jurnal yang tidak disebut.
 
+Hasil eksekusi run asli (Colab, 15 Desember 2026, data ASLI, 3,9 menit) ada di `executed/Kode_Final_Tugas_13_Kelompok_01_executed.ipynb`: semua tabel ringkas dan gambar yang menjadi sumber angka naskah. Output per siswa (lima kasus audit galat) diganti catatan karena datanya menyangkut anak di bawah umur.
+
 ### Menjalankan
 
 - **Colab:** buka `Kode_Final_Tugas_13_Kelompok_01.ipynb`, unggah file data (kalau punya akses) lewat panel Files, lalu Runtime > Run all.
@@ -57,6 +59,8 @@ data. Demo mode is built into the notebook (function `data_sintetis`). Numbers f
 lecturer.
 
 The notebook here is the submitted one, except that the school's name is replaced with "partner school" and the journal is not named.
+
+The output of the real run (Colab, 15 December 2026, real data, 3.9 minutes) is in `executed/Kode_Final_Tugas_13_Kelompok_01_executed.ipynb`: every summary table and figure the manuscript numbers come from. Per-student outputs (the five audited error cases) are replaced by a note because the data concern minors.
 
 ### Running
 
